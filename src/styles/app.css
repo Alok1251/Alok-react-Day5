@@ -2,7 +2,7 @@
 body {
   margin: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #f5f7fb;
+  background: #ebecec;
 }
 
 /* 🔹 Container */
@@ -13,9 +13,10 @@ body {
 
 /* 🔹 Title */
 .container h1 {
+  font-style:normal;
   font-size: 32px;
   margin-bottom: 20px;
-  color: #333;
+  color: #1e0909;
 }
 
 /* 🔹 Grid Layout */
@@ -30,7 +31,7 @@ body {
 .card {
   padding: 20px;
   border-radius: 12px;
-  background: white;
+  background: rgb(226, 250, 242);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   text-align: left;
   transition: all 0.3s ease;
